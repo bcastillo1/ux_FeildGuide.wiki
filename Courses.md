@@ -1,12 +1,12 @@
 # UX 1: The Principles
 More than how it looks.
 
-Cognition: The wide range of mental processes.
-Mental Model: Thoughts and expectations of how it works.
-Biases: Subjective ideas that influences mental models.
-Cognitive Load: Balance of too much and too little information.
-Affordance: All actions that are made physically possible by the properties of an object or an environment.
-Interaction Principles:
+* Cognition: The wide range of mental processes.
+* Mental Model: Thoughts and expectations of how it works.
+* Biases: Subjective ideas that influences mental models.
+* Cognitive Load: Balance of too much and too little information.
+* Affordance: All actions that are made physically possible by the properties of an object or an environment.
+* Interaction Principles:
 Consistency - all door handles look the same
 Perceivability - door handles at waist level
 Learnablility - no instructions to use door
